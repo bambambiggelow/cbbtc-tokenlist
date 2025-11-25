@@ -1,0 +1,11 @@
+{
+  "name": "cbbtc",
+  "symbol": "CBBTC",
+  "decimals": 18,
+  "chainId": 143,
+  "address": "0xfd68dE2D8AE5AE41b1b91E238264596c0a28d189",
+  "logoURI": "https://raw.githubusercontent.com/bambambiggelow/cbbtc-tokenlist/main/assets/monad/0xfd68dE2D8AE5AE41b1b91E238264596c0a28d189/logo.png",
+  "description": "CBBTC token on Monad chain",
+  "website": "",
+  "socials": {}
+}

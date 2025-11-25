@@ -1,0 +1,20 @@
+{
+  "name": "CBBTC Token List",
+  "logoURI": "https://raw.githubusercontent.com/bambambiggelow/cbbtc-tokenlist/main/assets/logo.png",
+  "timestamp": "2025-01-01T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": 143,
+      "address": "0xfd68dE2D8AE5AE41b1b91E238264596c0a28d189",
+      "name": "cbbtc",
+      "symbol": "CBBTC",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/bambambiggelow/cbbtc-tokenlist/main/assets/monad/0xfd68dE2D8AE5AE41b1b91E238264596c0a28d189/logo.png"
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
